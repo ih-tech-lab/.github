@@ -22,55 +22,39 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-<a href="https://takehomemath.com"><img src="https://raw.githubusercontent.com/ih-tech-lab/.github/main/profile/assets/icon-takehomemath.png" width="52" alt=""></a>
-
-### [TakeHomeMath](https://takehomemath.com)
-
-US take-home pay, itemised line by line — federal and state tax, Social Security
-and Medicare, and what each one costs you per paycheque.
-
-<sub>`takehomemath.com` · en · de · es</sub>
-
+<td width="50%">
+<a href="https://takehomemath.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ih-tech-lab/.github/main/profile/assets/card-takehomemath-dark.png">
+    <img src="https://raw.githubusercontent.com/ih-tech-lab/.github/main/profile/assets/card-takehomemath-light.png" alt="TakeHomeMath — takehomemath.com" width="420">
+  </picture>
+</a>
 </td>
-<td width="50%" valign="top">
-
-<a href="https://nettorechner.app"><img src="https://raw.githubusercontent.com/ih-tech-lab/.github/main/profile/assets/icon-nettorechner.png" width="52" alt=""></a>
-
-### [NettoRechner](https://nettorechner.app)
-
-German gross-to-net — wage tax, solidarity surcharge, church tax, all four
-social-insurance branches, and the employer cost nobody shows you.
-
-<sub>`nettorechner.app` · en · de · es</sub>
-
+<td width="50%">
+<a href="https://nettorechner.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ih-tech-lab/.github/main/profile/assets/card-nettorechner-dark.png">
+    <img src="https://raw.githubusercontent.com/ih-tech-lab/.github/main/profile/assets/card-nettorechner-light.png" alt="NettoRechner — nettorechner.app" width="420">
+  </picture>
+</a>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-<a href="https://spinrondo.com"><img src="https://raw.githubusercontent.com/ih-tech-lab/.github/main/profile/assets/icon-spinrondo.png" width="52" alt=""></a>
-
-### [SpinRondo](https://spinrondo.com)
-
-A random picker wheel for names, numbers, yes/no, letters and images — drawn,
-spun and decided entirely in your browser.
-
-<sub>`spinrondo.com` · en · de · es</sub>
-
+<td width="50%">
+<a href="https://spinrondo.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ih-tech-lab/.github/main/profile/assets/card-spinrondo-dark.png">
+    <img src="https://raw.githubusercontent.com/ih-tech-lab/.github/main/profile/assets/card-spinrondo-light.png" alt="SpinRondo — spinrondo.com" width="420">
+  </picture>
+</a>
 </td>
-<td width="50%" valign="top">
-
-<a href="https://overlaply.com"><img src="https://raw.githubusercontent.com/ih-tech-lab/.github/main/profile/assets/icon-overlaply.png" width="52" alt=""></a>
-
-### [Overlaply](https://overlaply.com)
-
-A cross-timezone meeting planner — add the places a meeting spans, set each
-one's working hours, and read off the hours that actually overlap.
-
-<sub>`overlaply.com` · en · de · es</sub>
-
+<td width="50%">
+<a href="https://overlaply.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ih-tech-lab/.github/main/profile/assets/card-overlaply-dark.png">
+    <img src="https://raw.githubusercontent.com/ih-tech-lab/.github/main/profile/assets/card-overlaply-light.png" alt="Overlaply — overlaply.com" width="420">
+  </picture>
+</a>
 </td>
 </tr>
 </table>
