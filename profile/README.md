@@ -99,6 +99,10 @@ one targets a single job people already search for, and is built to be a better
 answer to that job than what currently ranks for it — measured on speed,
 accessibility, mobile, privacy, transparency and localisation, not on features.
 
+These are free, and they are also how we hold ourselves to the standards we sell.
+Day to day, IH Tech is a small senior team that joins client teams as technical
+authority, embedded delivery and enablement — [**ihtech.ba**](https://ihtech.ba).
+
 The repositories in this organisation are private: each product keeps one for
 the issues its in-app contact form files, so a bug report from a user lands in
 the same tracker as the work.
