@@ -9,6 +9,7 @@
   <a href="https://takehomemath.com"><b>TakeHomeMath</b></a> &nbsp;·&nbsp;
   <a href="https://nettorechner.app"><b>NettoRechner</b></a> &nbsp;·&nbsp;
   <a href="https://spinrondo.com"><b>SpinRondo</b></a> &nbsp;·&nbsp;
+  <a href="https://getrenote.com"><b>re:note</b></a> &nbsp;·&nbsp;
   <a href="https://overlaply.com"><b>Overlaply</b></a>
 </p>
 
@@ -57,6 +58,16 @@
 </a>
 </td>
 </tr>
+<tr>
+<td colspan="2" align="center">
+<a href="https://getrenote.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ih-tech-lab/.github/main/profile/assets/card-renote-dark.png">
+    <img src="https://raw.githubusercontent.com/ih-tech-lab/.github/main/profile/assets/card-renote-light.png" alt="re:note — getrenote.com" width="420">
+  </picture>
+</a>
+</td>
+</tr>
 </table>
 
 ---
@@ -78,7 +89,8 @@
 
 ## About
 
-**IH Tech** builds and operates a small portfolio of independent web tools. Each
+**IH Tech** builds and operates a small portfolio of independent tools — four web
+apps and one browser extension. Each
 one targets a single job people already search for, and is built to be a better
 answer to that job than what currently ranks for it — measured on speed,
 accessibility, mobile, privacy, transparency and localisation, not on features.
