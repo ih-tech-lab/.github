@@ -63,7 +63,7 @@
 <a href="https://getrenote.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ih-tech-lab/.github/main/profile/assets/card-renote-dark.png">
-    <img src="https://raw.githubusercontent.com/ih-tech-lab/.github/main/profile/assets/card-renote-light.png" alt="re:note — getrenote.com" width="420">
+    <img src="https://raw.githubusercontent.com/ih-tech-lab/.github/main/profile/assets/card-renote-light.png" alt="re:note — getrenote.com, a browser side-panel notes extension" width="420">
   </picture>
 </a>
 </td>
@@ -72,7 +72,7 @@
 
 ---
 
-## What every one of them ships
+## What every web tool ships
 
 |                          |                                                                                                                            |
 | ------------------------ | -------------------------------------------------------------------------------------------------------------------------- |
@@ -84,6 +84,8 @@
 | **Measured, not tracked**| Cookieless traffic measurement only. Anything that would set a cookie asks first, and defaults to no.                       |
 | **Sourced and dated**    | Where a tool depends on published rates, every figure carries its source and the dates it is valid between.                 |
 | **Accessible**           | Keyboard operable, visible focus, labelled inputs, WCAG AA contrast.                                                        |
+
+<sub>These apply to the four web tools above. <b>re:note</b> is a browser extension with its own release cadence and its own privacy model — see its site.</sub>
 
 ---
 
