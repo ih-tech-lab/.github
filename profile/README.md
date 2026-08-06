@@ -10,7 +10,8 @@
   <a href="https://nettorechner.app"><b>NettoRechner</b></a> &nbsp;·&nbsp;
   <a href="https://spinrondo.com"><b>SpinRondo</b></a> &nbsp;·&nbsp;
   <a href="https://getrenote.com"><b>re:note</b></a> &nbsp;·&nbsp;
-  <a href="https://overlaply.com"><b>Overlaply</b></a>
+  <a href="https://overlaply.com"><b>Overlaply</b></a> &nbsp;·&nbsp;
+  <a href="https://clefpulse.com"><b>ClefPulse</b></a>
 </p>
 
 <p align="center">
@@ -59,7 +60,15 @@
 </td>
 </tr>
 <tr>
-<td colspan="2" align="center">
+<td width="50%">
+<a href="https://clefpulse.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ih-tech-lab/.github/main/profile/assets/card-clefpulse-dark.png">
+    <img src="https://raw.githubusercontent.com/ih-tech-lab/.github/main/profile/assets/card-clefpulse-light.png" alt="ClefPulse — clefpulse.com" width="420">
+  </picture>
+</a>
+</td>
+<td width="50%">
 <a href="https://getrenote.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ih-tech-lab/.github/main/profile/assets/card-renote-dark.png">
@@ -68,30 +77,31 @@
 </a>
 </td>
 </tr>
+
 </table>
 
 ---
 
 ## What every web tool ships
 
-|                          |                                                                                                                            |
-| ------------------------ | -------------------------------------------------------------------------------------------------------------------------- |
-| **Usable in one second** | The tool is above the fold and needs zero clicks to start. An account is never required to use it.                          |
-| **Your data stays put**  | The calculation runs in your browser. Salaries and inputs are not sent anywhere to be computed.                             |
-| **Three languages**      | English, German and Spanish from day one — including per-market number, currency and date formatting, not translated labels. |
-| **Shareable by URL**     | The inputs live in the address bar, so a link carries the exact result you are looking at.                                  |
-| **Installable, offline** | Each tool installs as an app and keeps working without a connection.                                                        |
-| **Measured, not tracked**| Cookieless traffic measurement only. Anything that would set a cookie asks first, and defaults to no.                       |
-| **Sourced and dated**    | Where a tool depends on published rates, every figure carries its source and the dates it is valid between.                 |
-| **Accessible**           | Keyboard operable, visible focus, labelled inputs, WCAG AA contrast.                                                        |
+|                           |                                                                                                                              |
+| ------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| **Usable in one second**  | The tool is above the fold and needs zero clicks to start. An account is never required to use it.                           |
+| **Your data stays put**   | The calculation runs in your browser. Salaries and inputs are not sent anywhere to be computed.                              |
+| **Three languages**       | English, German and Spanish from day one — including per-market number, currency and date formatting, not translated labels. |
+| **Shareable by URL**      | The inputs live in the address bar, so a link carries the exact result you are looking at.                                   |
+| **Installable, offline**  | Each tool installs as an app and keeps working without a connection.                                                         |
+| **Measured, not tracked** | Cookieless traffic measurement only. Anything that would set a cookie asks first, and defaults to no.                        |
+| **Sourced and dated**     | Where a tool depends on published rates, every figure carries its source and the dates it is valid between.                  |
+| **Accessible**            | Keyboard operable, visible focus, labelled inputs, WCAG AA contrast.                                                         |
 
-<sub>These apply to the four web tools above. <b>re:note</b> is a browser extension with its own release cadence and its own privacy model — see its site.</sub>
+<sub>These apply to the five web tools above. <b>re:note</b> is a browser extension with its own release cadence and its own privacy model — see its site.</sub>
 
 ---
 
 ## About
 
-**IH Tech** builds and operates a small portfolio of independent tools — four web
+**IH Tech** builds and operates a small portfolio of independent tools — five web
 apps and one browser extension. Each
 one targets a single job people already search for, and is built to be a better
 answer to that job than what currently ranks for it — measured on speed,
